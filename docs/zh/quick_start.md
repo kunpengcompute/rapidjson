@@ -1,6 +1,6 @@
 # 快速入门
 
-执行本文档操作前确保已安装基于鲲鹏优化的RapidJSON，详细安装步骤请参见《[安装指南](./installation_guide.md)》。
+本文档提供基于鲲鹏优化的RapidJSON处理JSON数据的使用过程，执行本文档操作前确保已安装基于鲲鹏优化的RapidJSON，详细安装步骤请参见《[安装指南](./installation_guide.md)》。
 
 安装成功后，主要生成产物位于安装目录中，如下：`/path/to/install/rapidjson-bin`中为安装后的目录文件。
 
@@ -16,20 +16,7 @@
     └── cmake/RapidJSON/          # CMake配置
 ```
 
-## 创建JSON数据
-
-创建一个JSON文件来保存结构化数据。示例文件名称`example.json`，文件内容如下。
-
-```json
-{
-  "project": "rapidjson",
-  "stars": 10,
-  "features": ["dom", "sax", "writer"],
-  "optimized": true
-}
-```
-
-## 编译示例文件
+## 配置环境变量
 
 RapidJSON是Header-only库，使用时只需要包含头文件路径。
 
@@ -41,7 +28,7 @@ export RAPIDJSON_HOME=/path/to/install/rapidjson-bin
 export CPLUS_INCLUDE_PATH=${RAPIDJSON_HOME}/include:${CPLUS_INCLUDE_PATH}
 ```
 
-### 生成C++示例代码
+## 生成C++示例代码
 
 创建`example.cc`文件，内容如下。
 
