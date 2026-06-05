@@ -1,6 +1,8 @@
 # 快速入门
 
-执行本文档操作前确保已安装基于鲲鹏优化的RapidJSON，详细安装步骤请参见《[安装指南](./installation_guide.md)》。安装成功后，主要生成产物位于安装目录中（例如：`/path/to/install/rapidjson-bin`）。
+执行本文档操作前确保已安装基于鲲鹏优化的RapidJSON，详细安装步骤请参见《[安装指南](./installation_guide.md)》。
+
+安装成功后，主要生成产物位于安装目录中，如下：`/path/to/install/rapidjson-bin`中为安装后的目录文件。
 
 ```text
 /path/to/install/rapidjson-bin/
@@ -31,7 +33,7 @@
 
 RapidJSON是Header-only库，使用时只需要包含头文件路径。
 
-设置环境变量如下：
+设置环境变量如下。
 
 ```bash
 # 假设安装在 /path/to/install/rapidjson-bin
@@ -101,7 +103,7 @@ int main() {
 
 ## 常用操作
 
-### DOM查询和修改
+**DOM查询和修改**
 
 RapidJSON支持通过DOM接口查询和修改JSON对象。
 
@@ -114,7 +116,7 @@ if (d.HasMember("count") && d["count"].IsInt()) {
 }
 ```
 
-### 使用SAX Writer输出JSON
+**使用SAX Writer输出JSON**
 
 Writer适合直接生成JSON文本，减少中间DOM对象开销。
 

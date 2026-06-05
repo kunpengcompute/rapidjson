@@ -7,28 +7,28 @@
 | 软件 | 版本要求 | 说明 |
 | ------ | ---------- | ------ |
 | 操作系统 | openEuler 22.03 LTS SP3 | Linux发行版 |
-| 编译器 | clang 16.0.6+<br>GCC 9.0+ | 支持C++03及以上标准，推荐C++11或更高版本 |
-| CMake | 3.5或更高版本 | 构建工具 |
-| Git | 2.0或更高版本 | 版本控制 |
-| Doxygen | 1.8+（可选） | 文档生成工具 |
+| 编译器 | clang 16.0.6版本及以上<br>GCC 9.0版本及以上 | 支持C++03及以上标准，推荐C++11或更高版本 |
+| CMake | 3.5版本及以上 | 构建工具 |
+| Git | 2.0版本及以上 | 版本控制 |
+| Doxygen | 1.8版本及以上（可选） | 文档生成工具 |
 
 ## 获取代码
 
-运行以下命令获取代码。
+1. 运行以下命令获取代码。
 
-```bash
-git clone -b dev https://gitcode.com/boostkit/rapidjson.git
-cd rapidjson
-```
+   ```bash
+   git clone -b dev https://gitcode.com/boostkit/rapidjson.git
+   cd rapidjson
+   ```
 
-如果使用补丁方式集成优化，可先获取上游RapidJSON源码，再应用master分支中的优化补丁。
+2. 如果使用补丁方式集成优化，可先获取上游RapidJSON源码，再应用master分支中的优化补丁。
 
-```bash
-git clone https://github.com/Tencent/rapidjson.git
-cd rapidjson
-git checkout 24b5e7a
-git apply /path/to/kunpeng_opti_v1.0.0.patch
-```
+   ```bash
+   git clone https://github.com/Tencent/rapidjson.git
+   cd rapidjson
+   git checkout 24b5e7a
+   git apply /path/to/kunpeng_opti_v1.0.0.patch
+   ```
 
 ## 编译安装
 
@@ -41,16 +41,21 @@ git apply /path/to/kunpeng_opti_v1.0.0.patch
 
 2. 配置构建。
 
-   ```bash
-   mkdir build
-   cd build
+   1. 创建构建目录`build`。
 
-   # RapidJSON为Header-only库，安装时主要复制头文件和CMake配置
-   cmake -DCMAKE_BUILD_TYPE=Release \
-         -DCMAKE_CXX_FLAGS="-O3" \
-         -DCMAKE_INSTALL_PREFIX=${RAPIDJSON_INSTALL_DIR} \
-         ..
-   ```
+      ```bash
+      mkdir build
+      cd build
+      ```
+
+   2. 配置并构建。RapidJSON为Header-only库，安装时主要复制头文件和CMake配置。
+
+      ```bash
+      cmake -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_CXX_FLAGS="-O3" \
+            -DCMAKE_INSTALL_PREFIX=${RAPIDJSON_INSTALL_DIR} \
+            ..
+      ```
 
 3. 编译。
 
@@ -105,7 +110,7 @@ git apply /path/to/kunpeng_opti_v1.0.0.patch
 
 ## 编译选项说明
 
-### CMake 常用选项
+### CMake常用选项
 
 | 选项 | 默认值 | 说明 |
 | ------ | -------- | ------ |
