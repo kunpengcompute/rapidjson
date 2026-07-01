@@ -133,11 +133,15 @@ cmake -DCMAKE_CXX_FLAGS="-O3 -march=armv8.2-a+simd -DRAPIDJSON_NEON" ..
 
 ## Running Test
 
-1. Go to the test directory.
+1. Ensure you are in the `build` directory.
 
-   ```shell
-   cd build
-   ```
+   - If the directory is not in the `build` directory, run the following command to go to the `build` directory.
+
+     ```shell
+     cd build
+     ```
+
+   - If the directory is already in the `build` directory, go to the next step.
 
 2. Select any of the following methods:
 

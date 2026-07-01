@@ -133,11 +133,15 @@ cmake -DCMAKE_CXX_FLAGS="-O3 -march=armv8.2-a+simd -DRAPIDJSON_NEON" ..
 
 ## 运行测试
 
-1. 进入测试目录。
+1. 确认当前是否在“build”目录中。
 
-   ```shell
-   cd build
-   ```
+   - 若不在“build”目录中，则使用以下命令进入“build”目录。
+
+     ```shell
+     cd build
+     ```
+
+   - 若已经在“build”目录中，则继续进行下一步操作。
 
 2. 以下三种方式任选其一执行即可。
 
