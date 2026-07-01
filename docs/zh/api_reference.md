@@ -8,11 +8,11 @@ RapidJSON字符串解析与序列化相关优化函数如[**表 1** 字符串优
 
 |名称|说明|
 |--|--|
-|ScanCopyUnescapedString(EncodedInputStream<UTF8<>, MemoryStream>&, StackStream<char>&)|针对UTF-8内存输入流的连续非转义字符串扫描和批量拷贝快速路径。|
+|ScanCopyUnescapedString|针对UTF-8内存输入流的连续非转义字符串扫描和批量拷贝快速路径。|
 |ScanUnescapedString|扫描字符串中第一个需要转义或非法控制字符的位置。|
 |CopyStringRange|将连续普通字符串片段批量写入`StringBuffer`。|
 |CopyUnescapedString|根据平台能力使用SSE/NEON或标量路径复制连续非转义字符串。|
-|Writer<StringBuffer>::WriteString|针对`StringBuffer`输出的字符串序列化特化实现。|
+|Writer<StringBuffer\>::WriteString|针对`StringBuffer`输出的字符串序列化特化实现。|
 
 ## 函数定义
 
@@ -120,7 +120,7 @@ RAPIDJSON_FORCEINLINE inline const char* CopyUnescapedString(
 
 返回复制结束位置。当遇到需要转义的字符时，返回该字符位置。
 
-### Writer<StringBuffer>::WriteString
+### Writer<StringBuffer\>::WriteString
 
 **函数功能**
 
