@@ -85,7 +85,7 @@
 
     回显结果如下：
 
-    ```text
+    ```output
     total 16
     drwxr-xr-x.  4 user user 4096 May 30 12:19 .
     drwxr-xr-x. 33 user user 4096 May 30 16:39 ..
@@ -101,7 +101,7 @@
 
    回显结果如下：
 
-   ```text
+   ```output
    -rw-r--r--. 1 user user  ... document.h
    -rw-r--r--. 1 user user  ... reader.h
    -rw-r--r--. 1 user user  ... writer.h
@@ -162,3 +162,9 @@ cmake -DCMAKE_CXX_FLAGS="-O3 -march=armv8.2-a+simd -DRAPIDJSON_NEON" ..
    ```shell
    ctest --parallel $(nproc)
    ```
+
+## 修订记录
+ 
+| 文档版本 | 发布日期 | 修改说明 |
+| :--- | :--- | :--- |
+| 01 | 2026-06-30 | 第一次正式发布。 |

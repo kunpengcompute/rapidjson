@@ -70,7 +70,7 @@
 </tr>
 <tr id="row1941037152117"><td class="cellrowborder" valign="top" width="45.019999999999996%" headers="mcps1.1.4.1.1 "><p id="p5143115122016"><a name="p5143115122016"></a><a name="p5143115122016"></a>《安装指南》</p>
 </td>
-<td class="cellrowborder" valign="top" width="38.019999999999996%" headers="mcps1.1.4.1.2 "><p id="p1914345202019"><a name="p1914345202019"></a><a name="p1914345202019"></a>提供基于鲲鹏优化代码RapidJSON的环境配置与编译安装的详细指导。</p>
+<td class="cellrowborder" valign="top" width="38.019999999999996%" headers="mcps1.1.4.1.2 "><p id="p1914345202019"><a name="p1914345202019"></a><a name="p1914345202019"></a>提供基于鲲鹏优化RapidJSON的环境配置与编译安装的详细指导。</p>
 </td>
 <td class="cellrowborder" valign="top" width="16.96%" headers="mcps1.1.4.1.3 "><p id="p84831950142316"><a name="p84831950142316"></a><a name="p84831950142316"></a>开源仓</p>
 </td>
@@ -95,3 +95,9 @@
 ### 获取文档的方法
 
 您可以通过访问[开源仓](https://gitcode.com/boostkit/rapidjson)浏览和获取相关文档。
+
+## 修订记录
+ 
+| 文档版本 | 发布日期 | 修改说明 |
+| :--- | :--- | :--- |
+| 01 | 2026-06-30 | 第一次正式发布。 |
