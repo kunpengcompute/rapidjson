@@ -1,8 +1,10 @@
 # RapidJSON介绍
 
+本文档介绍RapidJSON的模块划分与对外核心接口函数，涵盖SAX解析、DOM解析、JSON序列化与Schema校验等核心能力，适用于使用C++进行JSON数据解析与生成的开发者。
+
 ## 最新消息
 
-- [2026.06.30]：发布字符串解析与序列化快速路径优化，提升UTF-8内存输入解析和StringBuffer输出场景性能。
+- [2026-06-30]：发布字符串解析与序列化快速路径优化，提升UTF-8内存输入解析和StringBuffer输出场景性能。
 
 ## 项目简介
 
@@ -92,10 +94,10 @@ rapidjson/
 
 |资源名称|资源简介|
 |--|--|
-|[版本说明书](docs/zh/release_notes.md)|提供基于鲲鹏优化的RapidJSON每个发布版本的基础信息和特性更新说明。|
-|[快速入门](docs/zh/quick_start.md)|提供基于鲲鹏优化的RapidJSON快速上手示例与编译运行说明。|
-|[API参考](docs/zh/api_reference.md)|提供字符串解析和序列化优化相关接口说明与函数定义。|
-|[安装指南](docs/zh/installation_guide.md)|提供基于鲲鹏优化代码RapidJSON的环境配置与编译安装的详细指导。|
+|《[版本说明书](docs/zh/release_notes.md)》|提供基于鲲鹏优化的RapidJSON每个发布版本的基础信息和特性更新说明。|
+|《[快速入门](docs/zh/quick_start.md)》|提供基于鲲鹏优化的RapidJSON快速上手示例与编译运行说明。|
+|《[API参考](docs/zh/api_reference.md)》|提供字符串解析和序列化优化相关接口说明与函数定义。|
+|《[安装指南](docs/zh/installation_guide.md)》|提供基于鲲鹏优化RapidJSON的环境配置与编译安装的详细指导。|
 
 ## 免责声明
 
@@ -129,3 +131,9 @@ rapidjson/
 RapidJSON由华为公司主导贡献。
 
 感谢来自社区的每一个PR，欢迎贡献RapidJSON！
+
+## 修订记录
+ 
+| 文档版本 | 发布日期 | 修改说明 |
+| :--- | :--- | :--- |
+| 01 | 2026-06-30 | 第一次正式发布。 |
